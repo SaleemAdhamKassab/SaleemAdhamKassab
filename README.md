@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Saleem Kassab — Senior Software Engineer" width="100%" />
+  <img src="github-banner.png" alt="Saleem Kassab — Senior Software Engineer" width="100%" />
 </p>
 
 <p align="center">
