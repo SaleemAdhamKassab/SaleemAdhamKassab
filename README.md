@@ -1,5 +1,6 @@
-<h1 align="center">Saleem Kassab</h1>
-<h3 align="center">Senior Software Engineer · .NET & Angular</h3>
+<p align="center">
+  <img src="banner.png" alt="Saleem Kassab — Senior Software Engineer" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Damascus,_Syria-0A66C2?style=flat&logo=googlemaps&logoColor=white" />
